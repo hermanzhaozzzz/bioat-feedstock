@@ -1,18 +1,18 @@
-{% set version = "0.17.5.post1" %}
+{% set version = "0.17.6" %}
 
 package:
   name: bioat
-  version: "0.17.5.post1"
+  version: "0.17.6"
 
 source:
-  url: https://pypi.org/packages/source/b/bioat/bioat-{{ version }}.tar.gz
-  sha256: "7bdb304fc976b572bfc99d151c8406f31e5e78711d32200f7ae1a29972c8c62e"
+  url: https://files.pythonhosted.org/packages/source/b/bioat/bioat-{{ version }}.tar.gz
+  sha256: "aaaa172e1a5351ff91e27bc30685162bf4ae695b17130a1797be980a065f4bb6"
 
 build:
   entry_points:
     - bioat = bioat.__main__:main
   noarch: python
-  script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+  script: {{ PYTHON }} -m pip install . -vv
   number: 0
 
 requirements:
